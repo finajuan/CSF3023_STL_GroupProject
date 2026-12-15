@@ -14,8 +14,8 @@ This project focuses on the analysis and design of an Online Job Application Sys
 | **Name** | **Matric No.** | **Github Username** | **Role** |
 | :--- | :---: | :---: | :---: |
 | Saraniah A/P Sukumaran | S88830 | SARANIAH A/P SUKUMARAN | Introduction & Pseudocode |
-| Fernando Matthew Ling | S88617 | frendoling33-droid  | Flowchart |
-| Nur Izzati Hadfina Binti Mohd Ridzuan | S84787 | finajuan | Requirements & Formatting & Compiling |
+| Fernando Matthew Ling | S88617 | frendoling33-droid  | Requirements & Flowchart |
+| Nur Izzati Hadfina Binti Mohd Ridzuan | S84787 | finajuan | Formatting & Compiling |
 
 ### Project Structure
 - introduction/ - System Background and purpose
