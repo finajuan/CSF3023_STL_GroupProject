@@ -18,8 +18,8 @@ This project focuses on the analysis and design of an Online Job Application Sys
 | Nur Izzati Hadfina Binti Mohd Ridzuan | S84787 | finajuan | Formatting & Compiling |
 
 ### Project Structure
-- introduction/ - System Background and purpose
+- introduction/ - System Background, System Purpose, System Overview, Scope of the System
 - requirements/ - Five functional requirements
-- pseudocode/ - Five pseudocode 
-- flowcharts/ - Five flowcharts
+- pseudocode/ - Five pseudocodes
+- flowcharts/ - Five flowchart
 - report/ - Final PDF report
