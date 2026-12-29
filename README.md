@@ -14,12 +14,12 @@ This project focuses on the analysis and design of an Online Job Application Sys
 | **Name** | **Matric No.** | **Github Username** | **Role** |
 | :--- | :---: | :---: | :---: |
 | Saraniah A/P Sukumaran | S88830 | SARANIAH A/P SUKUMARAN | Introduction & Pseudocode |
-| Fernando Matthew Ling | S88617 | fern | Requirements & Flowchart |
+| Fernando Matthew Ling | S88617 | fern | Requirement & Flowchart |
 | Nur Izzati Hadfina Binti Mohd Ridzuan | S84787 | finajuan | Formatting & Compiling |
 
 ### Project Structure
 - introduction/ - System Background, System Purpose, System Overview, Scope of the System
 - requirements/ - Five functional requirements
-- pseudocode/ - Five pseudocodes
+- pseudocode/ - Five pseudocode
 - flowcharts/ - Five flowchart
 - report/ - Final PDF report
